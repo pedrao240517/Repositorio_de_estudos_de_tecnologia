@@ -85,6 +85,7 @@ serve pra aviso, alerta, comenta(deixar salvo) o código.
 
 //  pra comentarios em linha   (ctrl k + ctrl c)
 /**/ pra comentarios em blocos (alt+ shift +a)
+alt + shift + f pra identação automatica do codigo
 
 
 ### Constantes e variaveís
@@ -407,6 +408,63 @@ for (inicialização, condicao, incremento) {
 obs: inicialização nao precisa ser necessariamente no paramentro, mas quando temos uma varivael  apenas pro laço colocamos o i dentro do 
 parametro apenas por questões de boas práticas na programação
 
+obs: tem que tomar cuidado pra não criar um loop infinito
+
 outra forma e colocar o metodo length que pega todo  o tamanho da variavel, muito usado pra array 
 ````
+
+2. For in 
+````
+propriedade de repetição pra percorrer propriedades de  um objeto
+
+for(let chave in objeto){
+    // codigo a ser  executado para cada propriedade
+}
+
+````
+
+3. For of
+````
+Usado pra acessar valores diretamente de um array, lista sem precisar lidar com os índices
+
+for(let valor of iteravel){
+    // Código executado para cada valor
+}
+
+````
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
