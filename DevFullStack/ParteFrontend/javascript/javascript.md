@@ -415,10 +415,20 @@ outra forma e colocar o metodo length que pega todo  o tamanho da variavel, muit
 
 2. For in 
 ````
-propeidade de repetição pra percorrer propriedades de  um objeto
+propriedade de repetição pra percorrer propriedades de  um objeto
 
 for(let chave in objeto){
     // codigo a ser  executado para cada propriedade
+}
+
+````
+
+3. For of
+````
+Usado pra acessar valores diretamente de um array, lista sem precisar lidar com os índices
+
+for(let valor of iteravel){
+    // Código executado para cada valor
 }
 
 ````
