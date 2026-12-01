@@ -1252,7 +1252,7 @@ existe de linha unica e em bloco, geralmente usamos mais o em bloco
 
 ###  List (lista)- um array com superpoderes
 
-conceito: As Listas em Java são estruturas de dados que permitem armazenar e manipular coleções de objetos de forma dinâmica.
+conceito: As Listas em Java são estruturas de dados que permitem armazenar e manipular coleções de objetos de forma dinâmica e permite elementos duplicados.
 
 - Diferença de array e list
 
@@ -1260,7 +1260,11 @@ O array nos temos que determinar o tamanho (lugares da mémoria [referência de 
 
 A list no entanto, pode aumentar ou diminuir de tamanho automaticamente e tem métodos próprios que não lidam com memória, sendo desnecessário colocar seu tamanho.
 
+Arrays armazenam tipos primitivos e objetos  e lista apenas objetos, pra usar tipos primitivos em list deve usar wrapper como integer inves de int 
+
 - Como usar listas?
+
+1) ArrayList
 
 ##### instanciar o objeto:
 
@@ -1285,6 +1289,24 @@ nomedalista.set
 ##### Tamanho da lista
 
 list.size
+
+##### Verificar elementos 
+
+list.contains
+
+
+##### Limpar lista
+
+list.clear
+
+Obs: além disso podemos adicionar itens em uma posição especifica colocando seu indice e seu elemento.
+
+`listaDeCompras.add(1, "Sal Grosso");`
+
+### HashMap e Treemap
+
+O HashMap é utilizada pra aramzenar pares de chave-valor
+
 
 ### Generics  -rever sobre 
 
