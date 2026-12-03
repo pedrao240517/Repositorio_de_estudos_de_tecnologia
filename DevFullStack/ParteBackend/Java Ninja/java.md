@@ -474,6 +474,8 @@ O Garbage Collection é especialmente importante em linguagens como Java e C#, o
 
 https://www.mindmeister.com/app/map/3958307975
 
+![img_5.png](img_5.png)
+
 
 ## Nível intermediário
 
@@ -1305,8 +1307,58 @@ Obs: além disso podemos adicionar itens em uma posição especifica colocando s
 
 ### HashMap e Treemap
 
-O HashMap é utilizada pra aramzenar pares de chave-valor
+O HashMap é utilizada pra armazenar pares de chave-valor, ou seja um identificador único com um valor associado.
 
+ex: chave "Ana" -> Valor: 10 (pode servir pra notas na escola por exemplo nesse caso)
+
+estrutura:
+````
+HashMap<tipo1(chave), tipo2(valor)> nomeHashMap= new HashMap<>();
+````
+
+##### Pra adiconar valor
+
+notasAlunos.put("Pedro", 9.5);
+
+##### pra verificar valor 
+
+notasAlunos.get("Pedro");
+
+##### iterar no Hashmap
+
+1) iteração através da chave (key set )
+
+````
+for (String aluno : notasAlunos.keySet()){
+            double nota = notasAlunos.get(aluno);
+            System.out.println(aluno + " - " + nota);
+        }
+````
+
+2)  iteraração atrávez do entryset pegando a chave e o valor
+
+````
+for (Map.Entry<String, Double> nota : notasAlunos.entrySet()){
+            String nome = nota.getKey();
+            double valor = nota.getValue();
+            System.out.println(nome + " - " + valor);
+        }
+````
+
+obs: o hash map não mantém a ordem dos nossos elementos pois ele armazena 
+os valores em algo chamado tabela hash que armazena a memória em tempo de execução.
+
+
+### Tree map
+
+O tree map tem  esses valores ordenados e segue a mesma estrutura do hash map
+
+pra acessar os valores na ordem os principais são:
+
+````
+ System.out.println("Primeira chave: " + notasAlunos.firstKey());
+        System.out.println("Última chave: " + notasAlunos.lastKey());
+````
 
 ### Generics  -rever sobre 
 
