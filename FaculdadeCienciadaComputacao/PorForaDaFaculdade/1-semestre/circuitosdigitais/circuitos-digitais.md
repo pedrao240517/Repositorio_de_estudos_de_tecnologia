@@ -636,12 +636,62 @@ Ex:
 
 A regra básica e fazer de traz pra frente ou seja pegue o resultado final da expressão e depois vai regredindo.
 
+ex:  = CA + BC + ABC.
 
-ex: y = CA + BC + ABC.
+### 3.9 Portas NOR e Portas NAND
+
+Essas portas são combinações das operações básicas de AND, OR e NOT
 
 
+#### Porta NOR 
+
+Uma porta NOR é o mesmo que uma porta OR porém com um inversor na saída, sua
+expressão pode ser representada da seguinte forma.
+
+![img_36.png](img_36.png)
+
+sua tabela verdade e o completo oposto da tabela verdade da OR
+
+![img_37.png](img_37.png)
 
 
+#### Porta NAND 
+
+Uma porta NAND é o mesmo que uma porta AND porém com um inversor na sáida,
+sua expressão pode ser representada da seguinte forma:
+
+![img_38.png](img_38.png)
+
+
+sua tabela verdade e o completo oposto da tabela verdade da AND
+
+![img_39.png](img_39.png)
+
+
+### 3.9 Teoremas Booleanos
+
+1) Operação AND com variável 0 = 0
+2) Operação AND com variável X = X
+3) Operação AND com uma variável X = X
+4) Operação AND com variável X e inverso de X = 0
+5) Operação OR com variável 0 = X
+6) Operação OR com variável 1 = 1
+7) Operação OR com variável x em todas = X
+8) Operação OR com variável X e inverso de X = 1
+
+#### Teoremas com mais de uma variável
+
+- Leis comutativas(a ordem dos fatores não altera o produto)
+
+(9) x + y = y + x
+
+(10) x-y = y-x
+
+- Leis associativas (é possível agrupar varíaveis em expressões AND ou OR )
+
+(11) x+(y + z) = (x + y) + z = x + p + z
+
+(12) x(yz) = (xy)z = xyz
 
 
 

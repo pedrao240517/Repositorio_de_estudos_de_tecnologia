@@ -1,5 +1,10 @@
 let frutas = ["Maça","Pera","Uva","Laranja"]
 
-for(let valor of iteravel){
-    // Código executado para cada valor
+for(let fruta in frutas){
+   console.log(frutas[fruta])
+}
+
+
+for(let fruta of frutas){
+   console.log(fruta)
 }
