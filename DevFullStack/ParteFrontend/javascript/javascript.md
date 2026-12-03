@@ -124,7 +124,7 @@ obs: antes do ECMAScript 6 (ES6/ES2015) era tudo var. Var tem problemas de escop
 
 obs: é possível utilzar undeline(_)
 
-redeclaração (usar a palavra chave de declaração ) x retribuição (mudar o valor da variavel)
+redeclaração (usar a palavra chave de declaração ) vs retribuição (mudar o valor da variavel)
 
 resumo rápido:
  
@@ -430,17 +430,77 @@ Usado pra acessar valores diretamente de um array, lista sem precisar lidar com 
 for(let valor of iteravel){
     // Código executado para cada valor
 }
+também funciona pra strings 
+
+````
+4. While 
+````
+Usado pra repetir uma condição enquanto uma condição acontecer
+
+while(condição){
+    // Código executado durante a condição verdadeira 
+}
+sempre necessário usar um incrementador no final 
+
+````
+5. do.....while
+
+````
+Usado pra repetir uma condição enquanto uma condição acontecer, diferente do while ele executa uma vez, antes de verificar a condição
+
+do{
+   // Código executado durante a condição verdadeira 
+}while(condição)
+
+sempre necessário usar um incrementador no final 
 
 ````
 
+6. Break / continue
+````
+Sai imediatamente de um loop ou instrução switch, ignorando quaisquer iterações restantes.
+O continue por outro lado Ignora o restante da iteração atual e passa para a próxima. Ambos podem ser usados com rótulos para controlar loops aninhados.
 
+ex de uso do continue e break
 
+let numeros = [1,2,3,4,5];
 
+for(let numero of numeros ){
+    if(numero == 3){
+        continue;
+    }
+    if (numero == 4 ){
+        break;
+    }
+    console.log(numero)
+}
 
+resultado: 
+1
+2
+(pula o 3 por conta do continue e para no 4 por conta do break)
+````
+### Funções em Javascript
 
+As funções existem para que possamos reutilizar código ou seja um bloco de código que executa uma tarefa específica. Elas são blocos de código que são executados sempre que são invocados.
 
+Se a função está dentro de uma classe, é conhecida como método.
 
+- estrutura inicial de uma função
+````
+function nomeDaFuncao(parametro){
+    // execução da função
+}
 
+````
+- chamar no código
+
+nomeDaFuncao(parametro)
+
+entretanto essas funções tradicionais são içadas/hosting/elevada, causando problemas de bugs futuros no código pelo fato de a função não ter todos os paramêtros necessarios.
+
+vamos ver uma forma de evitar isso mas por enquanto vamos nos concentrar na execução da função, a forma de passar o valor 
+de parâmetro na função e durante a chamada da função e com esse valor ela vai executar as validações presentes nos códigos das funções.
 
 
 
