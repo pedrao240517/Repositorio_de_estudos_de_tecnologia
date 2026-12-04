@@ -49,8 +49,70 @@ obs: compiilador é um programa de computador que traduz o código-fonte (escrit
 
 O bytecode é uma representação intermediária de código, posicionada entre o código-fonte de alto nível (como Java ou Python) e o código de máquina que uma CPU física entende.Ele foi projetado para ser executado por uma Máquina Virtual (JVM)
 
-
 Detalhamento do processo da JVM no Futuro. 
+
+### JDK 25 
+
+Uma versão de Suporte de Longo Prazo (LTS) que atingiu a Disponibilidade Geral em 16 de setembro de 2025.
+sendo atualmente a mais recente versão do JDK de LTS
+
+- Mudanças importantes 
+
+1) Compact source files
+
+Funções (metódos podem ser declaradas fora de uma clase em termos práticos e visuais não é preciso declarar
+o psvm clásico pois ele ocorre de baixo dos panos agora, sendo necessário apenas declarar o método main
+
+ALém disso o método main foi reduzido a apenas ``void main(){}``
+
+Outra mudança foi com o comando escreva que foi reduzido apenas pra print e suas variações como println e pritf
+
+
+2) Pattern Matching Com Tipos Primitivos 
+
+A partir de agora eu posso usar expressões lógicas em switch cases 
+
+````
+String statusAcesso(int idade, boolean temConvite) {
+    return switch (idade) {
+        case int i when i < 0 || i > 120 -> "Idade inválida";
+        case int i when i >= 18 && temConvite -> "Acesso liberado";
+        case int i when i >= 18 && !temConvite -> "Precisa de convite";
+        case int i -> "Menor de idade";
+    };
+}    
+````
+
+além disso podemos usar os tipos primitivos agora em switch case
+
+````
+String analisarNumero(double valor) {
+return switch (valor) {
+case int i -> "Inteiro exato: " + i;
+case float f -> "Cabe em float: " + f;
+case double d -> "Precisa de double: " + d;
+};
+}
+````
+#### Melhorias de usuabilidades e importações
+
+1) Compact Object Headers
+
+Cada objeto em java ocupa um espaço na mémoria  pra armzenar seus dados e seus cabeçalhos, o jdk 25 melhorou esses cabeçalhos pra que ocupem menos memória
+
+2) Module Import Declarations 
+
+Diminui as importações do java podendo importar os módulos completos das classes
+
+3) outras Melhorias em ferramentas que ja existem 
+
+JFR = JAva Flight Recorder
+
+VECTOR API
+
+Concorrência estruturada
+
+obs: Essas mudanças não deletam as formas anteriores
 
 ### Lógica sequencial 
 
@@ -194,6 +256,12 @@ Scanner → classe usada para ler entradas do usuário
 
 System.in → entrada padrão do sistema (teclado)
 
+nextLine(); // recebe texto
+
+nextInt();  // recebe inteiro
+
+existem outros 
+
 #### Fundição de tipos (typecasting)
 
 Consiste em converter um tipo de dado em outro, sendo útil quando precisamos realizar operações com diferentes tipos de dados ou quando queremos armazenar um valor de um tipo de dado em uma variável de outro tipo de dado. 
@@ -279,18 +347,6 @@ public class NestedScopesExample {
     }
 }
 ````
-
-
-
-
-
-##### métodos
-
-É a sequência de passos colocadas dentro de uma escopo de uma classe, podendo ser do tipo void - não retorna valor(procedimento) e return - retorna valor(função)
-
-nextLine(); // recebe texto
-
-nextInt();  // recebe inteiro
 
 #### Operadores matematicos básicos (operadores Aritméticos)
 
@@ -474,6 +530,8 @@ O Garbage Collection é especialmente importante em linguagens como Java e C#, o
 
 https://www.mindmeister.com/app/map/3958307975
 
+![img_5.png](img_5.png)
+
 
 ## Nível intermediário
 
@@ -524,89 +582,60 @@ public class Main {
 ````
 
 vale resaltar que todas as variáveis declaradas dentro de um class a fim de dar caracteristicas a um objeto ém chamado de **atributo**.
-### Orientação a objeto 
+### O que é um objeto? 
 
-A Programação Orientada a Objetos (POO) é um paradigma(Um paradigma de desenvolvimento define o conjunto de crenças, conceitos e metodologias que guiam a forma como os profissionais abordam a criação de algo em desenvolvimento que organiza o código em "objetos" — que combinam dados e comportamentos. Ela é amplamente utilizada porque facilita a criação de sistemas complexos, promove a reutilização de código e torna a manutenção muito mais eficiente
+Um objeto é uma instância de uma Classe
 
-Primeiramente, quais os pilares da orientação a objeto: Emcapsulamento,Herança e Polimorfismo.
+Em termos simples, um objeto é uma entidade que possui estado(atributos) e comportamentos(métodos)
 
+Estado:Representado pelos atributos(variáveis)do objeto
 
-1) herança
+Comportamento: Representado pelos métodos(funções) do Objeto
 
-Usar caracteristicas de um class mãe em outras classes filhas para assim poupar codigo e agilizar trabalho.
+A classe é como uma planta de uma casa que defini todos  os atributos(variaveis ) da casa (ex:  int metragem, int quanrtos, int banheiro e etc).
+Dentro da Classe temos comportamentos como por exemplo pintar, construir e o objeto por fim é a casa 
 
-![alt text](../../imagens/image-19.png)
+classe = defini os atributos (molde/planta)
+objeto = instância ou seja a forma de algo da classe 
+atributos = caracteristicas da classe
+métodos = comportamentos do objeto
 
-pra isso é importante usar a palavra chave da herança na nossa classe - extends.
+### Funções(métodos)
 
-obs: ao usar a herança a ordem sequencial mostrada das variveis será com base a class mê/pai
+Função (método): É um bloco de código que realiza uma tarefa específica,que pode ser reutilizado em difentes partes do programa.
 
-obs: sobrescrição de métodos consiste em repitir o método da class mãe no filho adicionando o metódo na class filho
+Método: Termo usado em POO (como Java) que se refere a funções associdas a uma classe ou objeto.
 
-
-````
-package NivelIntermediario;
-
-public class Main {
-    static void main(String[] args) {
-
-
-        // Criar ninja Naruto - Naruto é um o Objeto 1
-        Uzumaki naruto = new Uzumaki();
-
-        naruto.nome = "Naruto Uzumaki";
-        naruto.aldeia="Aldeia da folha";
-        naruto.idade =18;
-        naruto.AumentoDechakra();
-
-
-        
-
-        // Criar ninja Sasuke - Sasuke é um objeto 2
-
-        Uchiha sasuke = new Uchiha();
-
-        sasuke.nome ="Sasuke Uchiha";
-        sasuke.idade = 18;
-        sasuke.aldeia ="Vila da Folha";
-        sasuke.ShariganAtivado();c
-    }
+- Sintaxe de definição de Métodos
 
 ````
-
-
-2) Polimorfismo
-
-Criar uma função unica (trecho de código[algoritmos]) que pode ser utilizada em diferentes classes com diferentes caracteristicas.
-
-Polimorfismo permite que objetos de diferentes classes sejam tratados como objetos de uma classe base comum, o que facilita a criação de código flexível e reutilizável.
-
-no caso você vai sobrescrever  o método que quer reutilizar em uma classe que você vai usar, pra isso use a o método @Override
-
-
-```
-package NivelIntermediario.Polimorfismo;
-
-public class Uchiha extends  Ninja {
-
-
-    // sobrescrever a classe ninja pelo uchiha - polimorfismo
-    @Override
-    public void habilidadeEspecial(){
-        System.out.println("Meu nome é "+ nome+ " e esse meu uchiha, um ataque de fogo");
-
-    }
+[modificadores de acesso][tipo de retorno][nome do método]([parametros]){
 }
-```
+
+ex: public void construir();
+
+````
+
+#### Modificadores de Acesso
+
+São palavaras chaves que controlam a visibilidade ou acessibilidade de classes, méodos, construtores e outros
+membros.
+
+Java fornece 4 Modificadores de acesso:
+
+1) private - pode ser acessado apenas na mesma class
+2) default - pode ser acessado apenas por classes do mesmo pacote
+3) protected- pode ser acessado por classes do mesmo pacote ou derivado da classes
+4) public - Pode ser acessado em qualquer classe independente se está
+   no mesmo pacote, outro , derivada ou não relacionada
+
+#### Nomear métodos(legibilidade)
+
+1) usar verbos que descrevam a ação do método(de preferência no infitivo)
+2) Uso do formatoCamelCaso
 
 
-
-3) Emcapsulamento 
-Capacidade de proteger variaveis e classes para que não haja vazamento e mantendo assim protegida e encpsulada nossos objetos. (evitar vazamento de dados)
-
-
-### Métodos e parâmetros 
-
+#### Tipos de métodos(tipos de retornos )
 Existem dois Tipos de métodos:
 
 1) Void -  Não precisa retornar nada pra gente (procedimento)
@@ -687,13 +716,107 @@ public class Calculadora {
 
 Etapas pra criação de método personalizado.
 
-1- Colar o método como público para que as outras class possam receber 
+1- Colar o método como público para que as outras class possam receber
 
 2- colocar o tipo de método utilizado
 
 3- colocar nome do método e parenteses(pra indicar que é um método)
 
 4- aplicar no objeto trabalhado o método
+
+#### Parâmetros de métodos
+
+Os parãmetros são os valores que você passa o método por meio dos valores das variáveis, sendo definidos dentro dos parênteses  após o nome do método
+
+#### Métodos de Instância e métodos estáticos
+
+Métodos de instância : Precisam ser chamados a partit de uma instância(0bjeto) da classe
+
+Métodos Estáticos: podem ser chamados diretamente a partir da classe sem a necessidade de um objeto
+
+
+
+### Orientação a objeto 
+
+A Programação Orientada a Objetos (POO) é um paradigma(Um paradigma de desenvolvimento define o conjunto de crenças, conceitos e metodologias que guiam a forma como os profissionais abordam a criação de algo em desenvolvimento que organiza o código em "objetos" — que combinam dados e comportamentos. Ela é amplamente utilizada porque facilita a criação de sistemas complexos, promove a reutilização de código e torna a manutenção muito mais eficiente
+
+Primeiramente, quais os pilares da orientação a objeto: Emcapsulamento,Herança , Polimorfismo e Abstração.
+
+
+1) herança
+
+Usar caracteristicas de um class mãe em outras classes filhas para assim poupar codigo e agilizar trabalho.
+
+![alt text](.../../Outros/imagens/image-19.png)
+
+pra isso é importante usar a palavra chave da herança na nossa classe - extends.
+
+obs: ao usar a herança a ordem sequencial mostrada das variveis será com base a class mê/pai
+
+obs: sobrescrição de métodos consiste em repitir o método da class mãe no filho adicionando o metódo na class filho
+
+
+````
+package NivelIntermediario;
+
+public class Main {
+    static void main(String[] args) {
+
+
+        // Criar ninja Naruto - Naruto é um o Objeto 1
+        Uzumaki naruto = new Uzumaki();
+
+        naruto.nome = "Naruto Uzumaki";
+        naruto.aldeia="Aldeia da folha";
+        naruto.idade =18;
+        naruto.AumentoDechakra();
+
+
+        
+
+        // Criar ninja Sasuke - Sasuke é um objeto 2
+
+        Uchiha sasuke = new Uchiha();
+
+        sasuke.nome ="Sasuke Uchiha";
+        sasuke.idade = 18;
+        sasuke.aldeia ="Vila da Folha";
+        sasuke.ShariganAtivado();c
+    }
+
+````
+
+
+2) Polimorfismo
+
+Criar uma função unica (trecho de código[algoritmos]) que pode ser utilizada em diferentes classes com diferentes caracteristicas.
+
+Polimorfismo permite que objetos de diferentes classes sejam tratados como objetos de uma classe base comum, o que facilita a criação de código flexível e reutilizável.
+
+no caso você vai sobrescrever  o método que quer reutilizar em uma classe que você vai usar, pra isso use a o método @Override
+
+
+```
+package NivelIntermediario.Polimorfismo;
+
+public class Uchiha extends  Ninja {
+
+
+    // sobrescrever a classe ninja pelo uchiha - polimorfismo
+    @Override
+    public void habilidadeEspecial(){
+        System.out.println("Meu nome é "+ nome+ " e esse meu uchiha, um ataque de fogo");
+
+    }
+}
+```
+
+
+
+3) Emcapsulamento 
+Capacidade de proteger variaveis e classes para que não haja vazamento e mantendo assim protegida e encpsulada nossos objetos. (evitar vazamento de dados)
+
+Ou seja restringir o acesso a alguns dos componentes da classe, geralmente tornando eles privados e fornecendo metódos públicos para acessá-los e modificá-los
 
 ### Interfaces
 
@@ -759,6 +882,10 @@ implementando na Main
 ```
 
 pense na interface como um um contrato, onde eu posso aceitar ou não esse contrato e caso aceite eu tenho que seguir as regras (usar as variveis e os metodos [dando corpo aos métodos])
+
+Outra forma de pensar é que ela seja um manual que passa o que deve ser feito(ex: uma tv  porém não mostra o como de aquela ação foi feita
+
+Ex: Manual de tv mostra como ligar e usar ela, mas não mostra o como (engenharia) por tras do funcionamento da TV
 
 ### Construtores - Organizando e padronizando objetos
 
@@ -972,20 +1099,7 @@ Caso eu queira mudar o método toString adicionando caracterisiticas novas ao m�
 
 ````        
 
-obs: é indicado ter um @override do toString 
-
-### Modificadores de Acesso
-
-São palavaras chaves que controlam a visibilidade ou acessibilidade de classes, méodos, construtores e outros 
-membros.
-
-Java fornece 4 Modificadores de acesso: 
-
-1) private - pode ser acessado apenas na mesma class
-2) default - pode ser acessado apenas por classes do mesmo pacote
-3) protected- pode ser acessado por classes do mesmo pacote ou derivado da classes
-4) public - Pode ser acessado em qualquer classe independente se está
-no mesmo pacote, outro , derivada ou não relacionada
+obs: é indicado ter um @override do toString
 
 ### Palavra reservada Static
 
@@ -1305,8 +1419,58 @@ Obs: além disso podemos adicionar itens em uma posição especifica colocando s
 
 ### HashMap e Treemap
 
-O HashMap é utilizada pra aramzenar pares de chave-valor
+O HashMap é utilizada pra armazenar pares de chave-valor, ou seja um identificador único com um valor associado.
 
+ex: chave "Ana" -> Valor: 10 (pode servir pra notas na escola por exemplo nesse caso)
+
+estrutura:
+````
+HashMap<tipo1(chave), tipo2(valor)> nomeHashMap= new HashMap<>();
+````
+
+##### Pra adiconar valor
+
+notasAlunos.put("Pedro", 9.5);
+
+##### pra verificar valor 
+
+notasAlunos.get("Pedro");
+
+##### iterar no Hashmap
+
+1) iteração através da chave (key set )
+
+````
+for (String aluno : notasAlunos.keySet()){
+            double nota = notasAlunos.get(aluno);
+            System.out.println(aluno + " - " + nota);
+        }
+````
+
+2)  iteraração atrávez do entryset pegando a chave e o valor
+
+````
+for (Map.Entry<String, Double> nota : notasAlunos.entrySet()){
+            String nome = nota.getKey();
+            double valor = nota.getValue();
+            System.out.println(nome + " - " + valor);
+        }
+````
+
+obs: o hash map não mantém a ordem dos nossos elementos pois ele armazena 
+os valores em algo chamado tabela hash que armazena a memória em tempo de execução.
+
+
+### Tree map
+
+O tree map tem  esses valores ordenados e segue a mesma estrutura do hash map
+
+pra acessar os valores na ordem os principais são:
+
+````
+ System.out.println("Primeira chave: " + notasAlunos.firstKey());
+        System.out.println("Última chave: " + notasAlunos.lastKey());
+````
 
 ### Generics  -rever sobre 
 
