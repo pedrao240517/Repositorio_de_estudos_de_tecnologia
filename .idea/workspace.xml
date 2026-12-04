@@ -5,29 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d664914e-30f8-41b7-a45f-0ea438640af9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/img_5.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/HashMapETreemap/EstuidoDeHashMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/HashMapETreemap/estudoDoTreeMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/Fibonacci.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/MaiorvalorNnumeros.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/TabuadaDeUmNumero.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/conta1ateN.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/contagemregressiva.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/fatorial.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/mediaDeNNumeros.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/numerosImparesAteN.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/potenciaDeUmNumero.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/somaDeNNúmeros.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/tamanhoDeNumero.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Outros/Extras/PerguntasEntrevistas/EntrevistasLogica.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FaculdadeCienciadaComputacao/PorForaDaFaculdade/1-semestre/circuitosdigitais/img_36.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FaculdadeCienciadaComputacao/PorForaDaFaculdade/1-semestre/circuitosdigitais/img_37.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FaculdadeCienciadaComputacao/PorForaDaFaculdade/1-semestre/circuitosdigitais/img_38.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FaculdadeCienciadaComputacao/PorForaDaFaculdade/1-semestre/circuitosdigitais/img_39.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/MultiploDeTres.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/numeroPrimo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/somaDeDigitos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/casa.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/plantaDaCasa.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteFrontend/javascript/javascript.md" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteFrontend/javascript/javascript.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteFrontend/javascript/logicaDeProgramacaoEmJS/FORof.js" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteFrontend/javascript/logicaDeProgramacaoEmJS/FORof.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FaculdadeCienciadaComputacao/PorForaDaFaculdade/1-semestre/circuitosdigitais/circuitos-digitais.md" beforeDir="false" afterPath="$PROJECT_DIR$/FaculdadeCienciadaComputacao/PorForaDaFaculdade/1-semestre/circuitosdigitais/circuitos-digitais.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/java.md" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/java.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/MaiorvalorNnumeros.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/MaiorvalorNnumeros.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -59,93 +44,98 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Dolar.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EstudoArrayList.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EstudoSwitchcase.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EstuidoDeHashMap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ExpressoesComparativas.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FOR.executor&quot;: &quot;Coverage&quot;,
-    &quot;Application.Fibonacci.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IF_AND_ELSE.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IMC.executor&quot;: &quot;Run&quot;,
-    &quot;Application.OperadoresLogicos.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SintaxeBasica.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TabuadaDeUmNumero.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TipoDeTriangulo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.While.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.anoBissexto.executor&quot;: &quot;Run&quot;,
-    &quot;Application.aprovadoReprovado.executor&quot;: &quot;Run&quot;,
-    &quot;Application.array1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.calculadoraSimples.executor&quot;: &quot;Run&quot;,
-    &quot;Application.carro.executor&quot;: &quot;Run&quot;,
-    &quot;Application.classificaçãoatleta.executor&quot;: &quot;Run&quot;,
-    &quot;Application.conta1ateN.executor&quot;: &quot;Run&quot;,
-    &quot;Application.contagemregressiva.executor&quot;: &quot;Run&quot;,
-    &quot;Application.deconto.executor&quot;: &quot;Run&quot;,
-    &quot;Application.desconto.executor&quot;: &quot;Run&quot;,
-    &quot;Application.diaDaSemana.executor&quot;: &quot;Run&quot;,
-    &quot;Application.diasvividos.executor&quot;: &quot;Run&quot;,
-    &quot;Application.dowhile.executor&quot;: &quot;Run&quot;,
-    &quot;Application.estudoDoTreeMap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.faixaEtaria.executor&quot;: &quot;Run&quot;,
-    &quot;Application.fatorial.executor&quot;: &quot;Run&quot;,
-    &quot;Application.logicasequencial (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.logicasequencial.executor&quot;: &quot;Run&quot;,
-    &quot;Application.main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.maiorDeDois.executor&quot;: &quot;Run&quot;,
-    &quot;Application.maiorTresNumeros.executor&quot;: &quot;Run&quot;,
-    &quot;Application.mediaDeNNumeros.executor&quot;: &quot;Run&quot;,
-    &quot;Application.mediaFinal.executor&quot;: &quot;Run&quot;,
-    &quot;Application.notaConceito.executor&quot;: &quot;Run&quot;,
-    &quot;Application.numeros.executor&quot;: &quot;Run&quot;,
-    &quot;Application.numerosImparesAteN.executor&quot;: &quot;Run&quot;,
-    &quot;Application.operadoresAritmeticos.executor&quot;: &quot;Run&quot;,
-    &quot;Application.parOuImpar.executor&quot;: &quot;Run&quot;,
-    &quot;Application.positivoNegativoZero.executor&quot;: &quot;Run&quot;,
-    &quot;Application.potenciaDeUmNumero.executor&quot;: &quot;Run&quot;,
-    &quot;Application.retangulo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.salario.executor&quot;: &quot;Run&quot;,
-    &quot;Application.soma.executor&quot;: &quot;Run&quot;,
-    &quot;Application.somaDeNNúmeros.executor&quot;: &quot;Run&quot;,
-    &quot;Application.tamanhoDeNumero.executor&quot;: &quot;Run&quot;,
-    &quot;Application.temperatura.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ternarios.executor&quot;: &quot;Run&quot;,
-    &quot;Application.tipoalargado.executor&quot;: &quot;Run&quot;,
-    &quot;Application.tipoextreito.executor&quot;: &quot;Run&quot;,
-    &quot;Application.trabalhandoComStrings (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.trabalhandoComStrings.executor&quot;: &quot;Run&quot;,
-    &quot;Application.troca.executor&quot;: &quot;Run&quot;,
-    &quot;Application.velocidade.executor&quot;: &quot;Run&quot;,
-    &quot;Application.vendedor.executor&quot;: &quot;Run&quot;,
-    &quot;Application.verificarNumeroPositivo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.verificartriangulo.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Pedro Lucas/source/Repositorio_de_estudos_de_tecnologia&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.import&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Dolar.executor": "Run",
+    "Application.EstudoArrayList.executor": "Run",
+    "Application.EstudoSwitchcase.executor": "Run",
+    "Application.EstuidoDeHashMap.executor": "Run",
+    "Application.ExpressoesComparativas.executor": "Run",
+    "Application.FOR.executor": "Coverage",
+    "Application.Fibonacci.executor": "Run",
+    "Application.IF_AND_ELSE.executor": "Run",
+    "Application.IMC.executor": "Run",
+    "Application.MaiorvalorNnumeros.executor": "Run",
+    "Application.MultiploDeTres.executor": "Run",
+    "Application.OperadoresLogicos.executor": "Run",
+    "Application.SintaxeBasica.executor": "Run",
+    "Application.TabuadaDeUmNumero.executor": "Run",
+    "Application.TipoDeTriangulo.executor": "Run",
+    "Application.While.executor": "Debug",
+    "Application.anoBissexto.executor": "Run",
+    "Application.aprovadoReprovado.executor": "Run",
+    "Application.array1.executor": "Run",
+    "Application.calculadoraSimples.executor": "Run",
+    "Application.carro.executor": "Run",
+    "Application.casa.executor": "Run",
+    "Application.classificaçãoatleta.executor": "Run",
+    "Application.conta1ateN.executor": "Run",
+    "Application.contagemregressiva.executor": "Run",
+    "Application.deconto.executor": "Run",
+    "Application.desconto.executor": "Run",
+    "Application.diaDaSemana.executor": "Run",
+    "Application.diasvividos.executor": "Run",
+    "Application.dowhile.executor": "Run",
+    "Application.estudoDoTreeMap.executor": "Run",
+    "Application.faixaEtaria.executor": "Run",
+    "Application.fatorial.executor": "Run",
+    "Application.logicasequencial (1).executor": "Run",
+    "Application.logicasequencial.executor": "Run",
+    "Application.main.executor": "Run",
+    "Application.maiorDeDois.executor": "Run",
+    "Application.maiorTresNumeros.executor": "Run",
+    "Application.mediaDeNNumeros.executor": "Run",
+    "Application.mediaFinal.executor": "Run",
+    "Application.notaConceito.executor": "Run",
+    "Application.numeroPrimo.executor": "Run",
+    "Application.numeros.executor": "Run",
+    "Application.numerosImparesAteN.executor": "Run",
+    "Application.operadoresAritmeticos.executor": "Run",
+    "Application.parOuImpar.executor": "Run",
+    "Application.positivoNegativoZero.executor": "Run",
+    "Application.potenciaDeUmNumero.executor": "Run",
+    "Application.retangulo.executor": "Run",
+    "Application.salario.executor": "Run",
+    "Application.soma.executor": "Run",
+    "Application.somaDeDigitos.executor": "Run",
+    "Application.somaDeNNúmeros.executor": "Run",
+    "Application.tamanhoDeNumero.executor": "Run",
+    "Application.temperatura.executor": "Run",
+    "Application.ternarios.executor": "Run",
+    "Application.tipoalargado.executor": "Run",
+    "Application.tipoextreito.executor": "Run",
+    "Application.trabalhandoComStrings (1).executor": "Run",
+    "Application.trabalhandoComStrings.executor": "Run",
+    "Application.troca.executor": "Run",
+    "Application.velocidade.executor": "Run",
+    "Application.vendedor.executor": "Run",
+    "Application.verificarNumeroPositivo.executor": "Run",
+    "Application.verificartriangulo.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Pedro Lucas/source/Repositorio_de_estudos_de_tecnologia",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "editor.preferences.import"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Pedro Lucas\source\Repositorio_de_estudos_de_tecnologia\Outros" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.array1">
+  <component name="RunManager">
     <configuration name="FOR" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="NivelBasico.Loops.FOR" />
       <module name="Java Ninja" />
