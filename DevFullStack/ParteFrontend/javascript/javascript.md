@@ -495,12 +495,60 @@ function nomeDaFuncao(parametro){
 ````
 - chamar no código
 
-nomeDaFuncao(parametro)
+nomeDaFuncao(parametro) // inicialização
 
 entretanto essas funções tradicionais são içadas/hosting/elevada, causando problemas de bugs futuros no código pelo fato de a função não ter todos os paramêtros necessarios.
 
 vamos ver uma forma de evitar isso mas por enquanto vamos nos concentrar na execução da função, a forma de passar o valor 
 de parâmetro na função e durante a chamada da função e com esse valor ela vai executar as validações presentes nos códigos das funções.
+
+- Formas mais atuais de criar funções(funções Modernas - E6+) 
+
+#### Arrow functions (funções flechas  [->])
+
+````
+() => {
+    
+}
+
+porém pra podemos usar temos que passar um nome pra ele por meio de uma variável ficando assim:
+
+variavel nomeFuncao = () => {}
+
+````
+o funcionamento de inicialização e escrever resultado dentro do bloco continua identico ao anterior
+
+
+obs: funções em Javascript são First class objets (objetos de primeira classe)
+
+Na prática, podemos usar funções como dados e atribuir a variáveis.
+
+ex: 
+
+````
+const minhaFuncao = () => {
+    console.log("Eu sou um dado")
+}
+
+minhaFuncao();
+
+isso da pra fazer coisas legais como colocar parametro de uma função  um função
+
+
+
+const minhaFuncao = () => {
+    console.log("Eu sou um dado")
+}
+
+const minhaFuncao2 = (Funcao) => {
+    Funcao();
+}
+minhaFuncao2(minhaFuncao);
+````
+não adequada pra construtores de objetos ou como métodos
+
+#### Retorno da função
+
 
 
 
