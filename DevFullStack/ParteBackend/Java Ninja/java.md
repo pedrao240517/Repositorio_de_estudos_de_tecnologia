@@ -602,6 +602,40 @@ métodos = comportamentos do objeto
 
 ### Funções(métodos)
 
+Função (método): É um bloco de código que realiza uma tarefa específica,que pode ser reutilizado em difentes partes do programa.
+
+Método: Termo usado em POO (como Java) que se refere a funções associdas a uma classe ou objeto.
+
+- Sintaxe de definição de Métodos
+
+````
+[modificadores de acesso][tipo de retorno][nome do método]([parametros]){
+}
+
+ex: public void construir();
+
+````
+
+#### Modificadores de Acesso
+
+São palavaras chaves que controlam a visibilidade ou acessibilidade de classes, méodos, construtores e outros
+membros.
+
+Java fornece 4 Modificadores de acesso:
+
+1) private - pode ser acessado apenas na mesma class
+2) default - pode ser acessado apenas por classes do mesmo pacote
+3) protected- pode ser acessado por classes do mesmo pacote ou derivado da classes
+4) public - Pode ser acessado em qualquer classe independente se está
+   no mesmo pacote, outro , derivada ou não relacionada
+
+#### Nomear métodos(legibilidade)
+
+1) usar verbos que descrevam a ação do método(de preferência no infitivo)
+2) Uso do formatoCamelCaso
+
+
+#### Tipos de métodos(tipos de retornos )
 Existem dois Tipos de métodos:
 
 1) Void -  Não precisa retornar nada pra gente (procedimento)
@@ -690,18 +724,30 @@ Etapas pra criação de método personalizado.
 
 4- aplicar no objeto trabalhado o método
 
+#### Parâmetros de métodos
+
+Os parãmetros são os valores que você passa o método por meio dos valores das variáveis, sendo definidos dentro dos parênteses  após o nome do método
+
+#### Métodos de Instância e métodos estáticos
+
+Métodos de instância : Precisam ser chamados a partit de uma instância(0bjeto) da classe
+
+Métodos Estáticos: podem ser chamados diretamente a partir da classe sem a necessidade de um objeto
+
+
+
 ### Orientação a objeto 
 
 A Programação Orientada a Objetos (POO) é um paradigma(Um paradigma de desenvolvimento define o conjunto de crenças, conceitos e metodologias que guiam a forma como os profissionais abordam a criação de algo em desenvolvimento que organiza o código em "objetos" — que combinam dados e comportamentos. Ela é amplamente utilizada porque facilita a criação de sistemas complexos, promove a reutilização de código e torna a manutenção muito mais eficiente
 
-Primeiramente, quais os pilares da orientação a objeto: Emcapsulamento,Herança e Polimorfismo.
+Primeiramente, quais os pilares da orientação a objeto: Emcapsulamento,Herança , Polimorfismo e Abstração.
 
 
 1) herança
 
 Usar caracteristicas de um class mãe em outras classes filhas para assim poupar codigo e agilizar trabalho.
 
-![alt text](../../imagens/image-19.png)
+![alt text](.../../Outros/imagens/image-19.png)
 
 pra isso é importante usar a palavra chave da herança na nossa classe - extends.
 
@@ -770,6 +816,8 @@ public class Uchiha extends  Ninja {
 3) Emcapsulamento 
 Capacidade de proteger variaveis e classes para que não haja vazamento e mantendo assim protegida e encpsulada nossos objetos. (evitar vazamento de dados)
 
+Ou seja restringir o acesso a alguns dos componentes da classe, geralmente tornando eles privados e fornecendo metódos públicos para acessá-los e modificá-los
+
 ### Interfaces
 
 Ela seria como uma janela/portal - Interfaces permitem que você especifique métodos que uma classe deve implementar, sem definir como esses métodos são executados.
@@ -834,6 +882,10 @@ implementando na Main
 ```
 
 pense na interface como um um contrato, onde eu posso aceitar ou não esse contrato e caso aceite eu tenho que seguir as regras (usar as variveis e os metodos [dando corpo aos métodos])
+
+Outra forma de pensar é que ela seja um manual que passa o que deve ser feito(ex: uma tv  porém não mostra o como de aquela ação foi feita
+
+Ex: Manual de tv mostra como ligar e usar ela, mas não mostra o como (engenharia) por tras do funcionamento da TV
 
 ### Construtores - Organizando e padronizando objetos
 
@@ -1047,20 +1099,7 @@ Caso eu queira mudar o método toString adicionando caracterisiticas novas ao m�
 
 ````        
 
-obs: é indicado ter um @override do toString 
-
-### Modificadores de Acesso
-
-São palavaras chaves que controlam a visibilidade ou acessibilidade de classes, méodos, construtores e outros 
-membros.
-
-Java fornece 4 Modificadores de acesso: 
-
-1) private - pode ser acessado apenas na mesma class
-2) default - pode ser acessado apenas por classes do mesmo pacote
-3) protected- pode ser acessado por classes do mesmo pacote ou derivado da classes
-4) public - Pode ser acessado em qualquer classe independente se está
-no mesmo pacote, outro , derivada ou não relacionada
+obs: é indicado ter um @override do toString
 
 ### Palavra reservada Static
 

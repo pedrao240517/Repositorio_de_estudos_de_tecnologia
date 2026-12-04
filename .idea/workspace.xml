@@ -5,14 +5,32 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d664914e-30f8-41b7-a45f-0ea438640af9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/MultiploDeTres.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/numeroPrimo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/somaDeDigitos.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/casa.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/plantaDaCasa.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/construcao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/execucao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/util.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/java.md" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/java.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/MaiorvalorNnumeros.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelBasico/Loops/exercicios/MaiorvalorNnumeros.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/HerancaMultipla/Anbu.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/HerancaMultipla/Anbu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/HerancaMultipla/Hatake.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/HerancaMultipla/Hatake.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/HerancaMultipla/Hokage.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/HerancaMultipla/Hokage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/HerancaMultipla/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/HerancaMultipla/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/HerancaMultipla/Ninja.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/HerancaMultipla/Ninja.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/HerancaMultipla/Sharigan.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/HerancaMultipla/Sharigan.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/HerancaMultipla/Uchiha.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/HerancaMultipla/Uchiha.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/casa.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/casa.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/plantaDaCasa.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/plantaDaCasa.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POObasicoeOutros/Boruto.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/POObasicoeOutros/Boruto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POObasicoeOutros/Haruno.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/POObasicoeOutros/Haruno.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POObasicoeOutros/Hyuga.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/POObasicoeOutros/Hyuga.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POObasicoeOutros/HyugaUzumaki.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/POObasicoeOutros/HyugaUzumaki.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POObasicoeOutros/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/POObasicoeOutros/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POObasicoeOutros/Ninja.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/POObasicoeOutros/Ninja.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POObasicoeOutros/Uchiha.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/POObasicoeOutros/Uchiha.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POObasicoeOutros/Uzumaki.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/POObasicoeOutros/Uzumaki.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/modificadoresDeAcesso/modificadoresDeAcesso.java" beforeDir="false" afterPath="$PROJECT_DIR$/DevFullStack/ParteBackend/Java Ninja/src/NivelIntermediario/POO/modificadoresDeAcesso/modificadoresDeAcesso.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java Ninja/NivelIntermediario/POO/casa.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Java Ninja/NivelIntermediario/POO/casa.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java Ninja/NivelIntermediario/POO/plantaDaCasa.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Java Ninja/NivelIntermediario/POO/plantaDaCasa.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java Ninja/NivelIntermediario/modificadoresDeAcesso/modificadoresDeAcesso.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,6 +44,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
@@ -77,6 +96,7 @@
     "Application.diasvividos.executor": "Run",
     "Application.dowhile.executor": "Run",
     "Application.estudoDoTreeMap.executor": "Run",
+    "Application.execucao.executor": "Run",
     "Application.faixaEtaria.executor": "Run",
     "Application.fatorial.executor": "Run",
     "Application.logicasequencial (1).executor": "Run",

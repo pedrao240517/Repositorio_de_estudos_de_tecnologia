@@ -1,6 +1,6 @@
 package NivelIntermediario.POO;
 
-public class casa {
+public class casa implements construcao {
     public static void main(String[] args) {
         // Criando o objeto casa
         plantaDaCasa casa = new plantaDaCasa();
@@ -17,5 +17,27 @@ public class casa {
         casa.construir();
         System.out.println("------------------------");
         casa.pintar();
+
+        int resultado = casa.somarMetragem();
+        System.out.println("O resultado da metragem é: " + resultado);
+
+        casa.mudarCorDaParede("Branco");
+        casa.pintar();
+
+    }
+
+    @Override
+    public void construir() {
+
+    }
+
+    @Override
+    public void pintar(String cor) {
+
+    }
+
+    @Override
+    public int custoPorMetro(int custoPorMetro) {
+        return 0;
     }
 }

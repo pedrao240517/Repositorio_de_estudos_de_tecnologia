@@ -21,4 +21,12 @@ public class plantaDaCasa {
         System.out.println("Cor: " + cor);
     }
 
+    public void mudarCorDaParede(String novaCor){
+        cor = novaCor;
+    }
+
+    public int somarMetragem(){
+        return metragem * (numeroDeQuartos + numeroDeBanheiros);
+    }
+
 }
